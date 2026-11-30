@@ -7,11 +7,41 @@ English and Japanese Games and Quiz
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
+- [Sample Article — Tiktok Entertainment (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-tiktok-entertainment-easy.html) — updated 30 Nov 2026
+- [Sample Article — Think Before You Buy (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-think-before-you-buy-easy.html) — updated 30 Nov 2026
+- [Sample Article — Teh Tarik Drinks (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teh-tarik-drinks-easy.html) — updated 30 Nov 2026
+- [Sample Article — Teenagers Pets (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-pets-easy.html) — updated 30 Nov 2026
+- [Sample Article — Staying Positive (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-staying-positive-easy.html) — updated 30 Nov 2026
+- [Sample Article — Teenagers Ai (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-ai-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Musical Instrument (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-musical-instrument-easy.html) — updated 30 Nov 2026
+- [Sample Article — Love Our River (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-love-our-river-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Leisure Activity (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-leisure-activity-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Langkawi Dream Destination (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-langkawi-dream-destination-easy.html) — updated 30 Nov 2026
+- [Sample Article — Haze Climate Change Health (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-haze-climate-change-health-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Keeping Environment Clean (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-keeping-environment-clean-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Independence Day (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-independence-day-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Hari Raya Aidilfitri (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-hari-raya-aidilfitri-easy.html) — updated 30 Nov 2026
+- [Sample Article — Good Leader (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-good-leader-easy.html) — updated 30 Nov 2026
+- [Sample Article — Financial Literacy Teens (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-financial-literacy-teens-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Reading E-books Among Teenagers (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ebooks-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Entertainment Learning (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-entertainment-learning-easy.html) — updated 30 Nov 2026
+- [Sample Article — Eco Friendly Lifestyle (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-eco-friendly-lifestyle-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Chinese New Year (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-chinese-new-year-easy.html) — updated 30 Nov 2026
+- [Sample Article — Digital Revolution (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-digital-revolution-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Capcut Mobile App (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-capcut-mobile-app-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Cyberbullying (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cyberbullying-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Being Loving (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-loving-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Being Hardworking (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-hardworking-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Being Charitable (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-charitable-easy.html) — updated 30 Nov 2026
+- [Sample Article — Ai Smart Tool Dangerous Shortcut (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ai-smart-tool-dangerous-shortcut-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Balanced Diet (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-balanced-diet-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Cameron Highlands Trip (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cameron-highlands-trip-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Bullying In Schools (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-bullying-in-schools-easy.html) — updated 30 Nov 2026
+- [Sample Essay — Reading E-books Among Teenagers (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ebooks-normal.html) — updated 30 Nov 2026
 - [Sample Report — Leadership Seminar Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-leadership-seminar-report-normal.html) — updated 25 Nov 2026
 - [Sample Report — Leadership Seminar Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-leadership-seminar-report-easy.html) — updated 25 Nov 2026
 - [Sample Essay — Being Hardworking (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-hardworking-normal.html) — updated 25 Nov 2026
 - [Sample Article — Ai Smart Tool Dangerous Shortcut (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ai-smart-tool-dangerous-shortcut-normal.html) — updated 25 Nov 2026
-- [Sample Article — Haze Climate Change Health (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-haze-climate-change-health-easy.html) — updated 25 Nov 2026
 - [Sample Article — Haze Climate Change Health (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-haze-climate-change-health-normal.html) — updated 25 Nov 2026
 - [Sample Report — Students Reading Habits Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-students-reading-habits-report-easy.html) — updated 25 Nov 2026
 - [Sample Report — Students Reading Habits Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-students-reading-habits-report-normal.html) — updated 25 Nov 2026
@@ -21,12 +51,9 @@ Recently updated games appear first in each category.
 - [Sample Story — Polluted River Realisation Story (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-polluted-river-realisation-story-easy.html) — updated 24 Nov 2026
 - [Sample Story — Examination Results Story (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-examination-results-story-normal.html) — updated 24 Nov 2026
 - [Sample Story — Examination Results Story (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-examination-results-story-easy.html) — updated 24 Nov 2026
-- [Sample Article — Ai Smart Tool Dangerous Shortcut (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ai-smart-tool-dangerous-shortcut-easy.html) — updated 24 Nov 2026
-- [Sample Essay — Being Hardworking (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-hardworking-easy.html) — updated 24 Nov 2026
 - [SPM Elaboration Builder — Being Hardworking (NORMAL)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-being-hardworking-normal.html) — updated 24 Nov 2026
 - [SPM Elaboration Builder — Being Hardworking (EASY)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-being-hardworking-easy.html) — updated 24 Nov 2026
 - [Sample Essay — Bullying In Schools (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-bullying-in-schools-normal.html) — updated 24 Nov 2026
-- [Sample Essay — Bullying In Schools (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-bullying-in-schools-easy.html) — updated 24 Nov 2026
 - [Sample Story — Cempaka Labubu Blind Box Story (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cempaka-labubu-blind-box-story-normal.html) — updated 23 Nov 2026
 - [Sample Story — Cempaka Labubu Blind Box Story (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cempaka-labubu-blind-box-story-easy.html) — updated 23 Nov 2026
 - [Sample Story — Yellow Door Psychological Horror Story (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-yellow-door-psychological-horror-story-normal.html) — updated 23 Nov 2026
@@ -56,9 +83,7 @@ Recently updated games appear first in each category.
 - [Sample Report — Study Effectively Workshop Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-study-effectively-workshop-report-normal.html) — updated 23 Nov 2026
 - [Sample Report — Study Effectively Workshop Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-study-effectively-workshop-report-easy.html) — updated 23 Nov 2026
 - [Sample Article — Teenagers Pets (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-pets-normal.html) — updated 23 Nov 2026
-- [Sample Article — Teenagers Pets (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-pets-easy.html) — updated 23 Nov 2026
 - [Sample Article — Teenagers Ai (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-ai-normal.html) — updated 23 Nov 2026
-- [Sample Article — Teenagers Ai (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-ai-easy.html) — updated 23 Nov 2026
 - [Sample Report — Spending Habits Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-spending-habits-report-normal.html) — updated 23 Nov 2026
 - [Sample Report — Spending Habits Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-spending-habits-report-easy.html) — updated 23 Nov 2026
 - [Sample Review — Smartphone Review (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-smartphone-review-normal.html) — updated 23 Nov 2026
@@ -68,69 +93,44 @@ Recently updated games appear first in each category.
 - [Sample Review — School Canteen Review (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-school-canteen-review-normal.html) — updated 23 Nov 2026
 - [Sample Review — School Canteen Review (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-school-canteen-review-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Musical Instrument (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-musical-instrument-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Musical Instrument (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-musical-instrument-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Leisure Activity (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-leisure-activity-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Leisure Activity (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-leisure-activity-easy.html) — updated 23 Nov 2026
 - [Sample Report — Language Carnival Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-language-carnival-report-normal.html) — updated 23 Nov 2026
 - [Sample Report — Language Carnival Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-language-carnival-report-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Langkawi Dream Destination (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-langkawi-dream-destination-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Langkawi Dream Destination (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-langkawi-dream-destination-easy.html) — updated 23 Nov 2026
 - [Sample Review — Kudrat 1968 Review (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-kudrat-1968-review-normal.html) — updated 23 Nov 2026
 - [Sample Review — Kudrat 1968 Review (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-kudrat-1968-review-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Keeping Environment Clean (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-keeping-environment-clean-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Keeping Environment Clean (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-keeping-environment-clean-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Independence Day (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-independence-day-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Independence Day (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-independence-day-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Hari Raya Aidilfitri (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-hari-raya-aidilfitri-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Hari Raya Aidilfitri (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-hari-raya-aidilfitri-easy.html) — updated 23 Nov 2026
 - [Sample Article — Good Leader (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-good-leader-normal.html) — updated 23 Nov 2026
-- [Sample Article — Good Leader (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-good-leader-easy.html) — updated 23 Nov 2026
 - [Sample Report — Fun Run Activity Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-fun-run-activity-report-normal.html) — updated 23 Nov 2026
 - [Sample Report — Fun Run Activity Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-fun-run-activity-report-easy.html) — updated 23 Nov 2026
 - [Sample Article — Financial Literacy Teens (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-financial-literacy-teens-normal.html) — updated 23 Nov 2026
-- [Sample Article — Financial Literacy Teens (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-financial-literacy-teens-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Entertainment Learning (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-entertainment-learning-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Entertainment Learning (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-entertainment-learning-easy.html) — updated 23 Nov 2026
 - [Sample Article — Eco Friendly Lifestyle (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-eco-friendly-lifestyle-normal.html) — updated 23 Nov 2026
-- [Sample Article — Eco Friendly Lifestyle (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-eco-friendly-lifestyle-easy.html) — updated 23 Nov 2026
-- [Sample Essay — Reading E-books Among Teenagers (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ebooks-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Reading E-books Among Teenagers (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-ebooks-easy.html) — updated 23 Nov 2026
 - [Sample Report — E Learning Day Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-e-learning-day-report-normal.html) — updated 23 Nov 2026
 - [Sample Report — E Learning Day Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-e-learning-day-report-easy.html) — updated 23 Nov 2026
 - [Sample Article — Digital Revolution (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-digital-revolution-normal.html) — updated 23 Nov 2026
-- [Sample Article — Digital Revolution (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-digital-revolution-easy.html) — updated 23 Nov 2026
 - [Sample Review — Desaru Coast Review (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-desaru-coast-review-normal.html) — updated 23 Nov 2026
 - [Sample Review — Desaru Coast Review (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-desaru-coast-review-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Cyberbullying (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cyberbullying-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Cyberbullying (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cyberbullying-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Chinese New Year (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-chinese-new-year-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Chinese New Year (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-chinese-new-year-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Capcut Mobile App (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-capcut-mobile-app-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Capcut Mobile App (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-capcut-mobile-app-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Cameron Highlands Trip (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cameron-highlands-trip-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Cameron Highlands Trip (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-cameron-highlands-trip-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Being Loving (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-loving-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Being Loving (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-loving-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Being Charitable (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-charitable-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Being Charitable (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-being-charitable-easy.html) — updated 23 Nov 2026
 - [Sample Review — Batu Pahat Mall Review (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-batu-pahat-mall-review-normal.html) — updated 23 Nov 2026
 - [Sample Review — Batu Pahat Mall Review (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-batu-pahat-mall-review-easy.html) — updated 23 Nov 2026
 - [Sample Essay — Balanced Diet (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-balanced-diet-normal.html) — updated 23 Nov 2026
-- [Sample Essay — Balanced Diet (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-balanced-diet-easy.html) — updated 23 Nov 2026
 - [Sample Review — Attack On Titan Review (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-attack-on-titan-review-normal.html) — updated 23 Nov 2026
 - [Sample Review — Attack On Titan Review (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-attack-on-titan-review-easy.html) — updated 23 Nov 2026
 - [Sample Review — Animal Shelter (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-animal-shelter-normal.html) — updated 23 Nov 2026
 - [Sample Review — Animal Shelter (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-animal-shelter-easy.html) — updated 23 Nov 2026
 - [Sample Article — Tiktok Entertainment (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-tiktok-entertainment-normal.html) — updated 23 Nov 2026
-- [Sample Article — Tiktok Entertainment (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-tiktok-entertainment-easy.html) — updated 23 Nov 2026
 - [Sample Article — Think Before You Buy (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-think-before-you-buy-normal.html) — updated 23 Nov 2026
-- [Sample Article — Think Before You Buy (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-think-before-you-buy-easy.html) — updated 23 Nov 2026
 - [Sample Article — Teh Tarik Drinks (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teh-tarik-drinks-normal.html) — updated 23 Nov 2026
-- [Sample Article — Teh Tarik Drinks (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teh-tarik-drinks-easy.html) — updated 23 Nov 2026
 - [Sample Article — Staying Positive (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-staying-positive-normal.html) — updated 23 Nov 2026
-- [Sample Article — Staying Positive (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-staying-positive-easy.html) — updated 23 Nov 2026
 - [Sample Article — Love Our River (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-love-our-river-normal.html) — updated 23 Nov 2026
-- [Sample Article — Love Our River (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-love-our-river-easy.html) — updated 23 Nov 2026
 - [Sample Report — Camping Activity Report (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-camping-activity-report-normal.html) — updated 23 Nov 2026
 - [Sample Report — Camping Activity Report (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-camping-activity-report-easy.html) — updated 23 Nov 2026
 - [SPM Elaboration Builder — Financial Literacy Teens (NORMAL)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-financial-literacy-teens-normal.html) — updated 13 Nov 2026
