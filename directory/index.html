@@ -168,7 +168,7 @@ html.embedded-view .game-sub{gap:4px}
         <button type="button" class="category-tab" data-category="SPM Practice" aria-pressed="true"><span class="category-icon" aria-hidden="true">🎓</span><span>SPM Practice</span></button>
         <button type="button" class="category-tab" data-category="Grammar" aria-pressed="false"><span class="category-icon" aria-hidden="true">🧩</span><span>Grammar</span></button>
         <button type="button" class="category-tab" data-category="Vocabulary" aria-pressed="false"><span class="category-icon" aria-hidden="true">📚</span><span>Vocabulary</span></button>
-        <button type="button" class="category-tab" data-category="Sample Essays" aria-pressed="false"><span class="category-icon" aria-hidden="true">📖</span><span>Writing Samples</span></button>
+        <button type="button" class="category-tab" data-category="Sample Essays" aria-pressed="false"><span class="category-icon" aria-hidden="true">📖</span><span>Sample Essays</span></button>
       </div>
     </div>
 
@@ -895,7 +895,7 @@ function updateFilters(){
    'SPM Practice':'📝 SPM Practice',
    'Grammar':'🧩 Grammar',
    'Vocabulary':'📚 Vocabulary',
-   'Sample Essays':'📖 Writing Samples'
+   'Sample Essays':'📖 Sample Essays'
   };
   sectionTitle.textContent=heading[activeCategory];
   sectionSub.textContent=activeCategory==='SPM Practice'
@@ -905,7 +905,7 @@ function updateFilters(){
     :activeCategory==='Sample Essays'
      ?'Read model essays, reviews, stories and other writing formats with Malay vocabulary meanings.'
      :'Word meaning, spelling and vocabulary practice.';
-  field.placeholder='Search '+(activeCategory==='Sample Essays'?'writing samples':activeCategory+' games')+' or topics…';
+  field.placeholder='Search '+(activeCategory==='Sample Essays'?'sample essays':activeCategory+' games')+' or topics…';
  }else{
   sectionTitle.textContent=activeJapaneseCategory==='All'?'🇯🇵 Japanese Games':'🇯🇵 '+activeJapaneseCategory;
   sectionSub.textContent=activeJapaneseCategory==='All'?'Most recently updated first, within Japanese.':'Browse '+activeJapaneseCategory+' games, newest first.';
@@ -1012,7 +1012,7 @@ function render(){
   (activeLanguage==='Japanese'
    ? (activeJapaneseCategory==='All'||g.japaneseCategory===activeJapaneseCategory)
    : g.category===activeCategory));
- totalHint.textContent=loaded?'· showing '+(matches.length?start+1:0)+'–'+Math.min(start+PAGE_SIZE,matches.length)+' of '+matches.length+' · '+scope.length+' total in '+(activeLanguage==='English'?(activeCategory==='Sample Essays'?'Writing Samples':activeCategory):(activeJapaneseCategory==='All'?'Japanese':activeJapaneseCategory)):'';
+ totalHint.textContent=loaded?'· showing '+(matches.length?start+1:0)+'–'+Math.min(start+PAGE_SIZE,matches.length)+' of '+matches.length+' · '+scope.length+' total in '+(activeLanguage==='English'?(activeCategory==='Sample Essays'?'Sample Essays':activeCategory):(activeJapaneseCategory==='All'?'Japanese':activeJapaneseCategory)):'';
  empty.hidden=matches.length>0 || !loaded;
  empty.textContent=activeLanguage==='English' && activeCategory==='Sample Essays' && activeSampleType!=='All' ? '📂 No '+activeSampleType.toLowerCase()+' samples found'+(q?' for this search.':' yet. New samples will appear here automatically.') : '🔍 No games found. Try another word!';
  clear.classList.toggle('visible',Boolean(field.value));
