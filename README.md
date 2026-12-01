@@ -3,10 +3,14 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**418 games** — automatically updated when an HTML game is added or changed.
+**422 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
+- [Sample Article — Books Or Films Article (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-books-or-films-article-normal.html) — updated 01 Dec 2026
+- [Sample Article — Books Or Films Article (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-books-or-films-article-easy.html) — updated 01 Dec 2026
+- [SPM Elaboration Builder — Books Or Films Article (NORMAL)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-books-or-films-article-normal.html) — updated 01 Dec 2026
+- [SPM Elaboration Builder — Books Or Films Article (EASY)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-books-or-films-article-easy.html) — updated 01 Dec 2026
 - [Sample Essay — My Ambition Entrepreneur (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-my-ambition-entrepreneur-normal.html) — updated 01 Dec 2026
 - [Sample Essay — My Ambition Entrepreneur (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-my-ambition-entrepreneur-easy.html) — updated 01 Dec 2026
 - [SPM Elaboration Builder — My Ambition Entrepreneur (NORMAL)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-my-ambition-entrepreneur-normal.html) — updated 01 Dec 2026
