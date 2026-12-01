@@ -3,10 +3,14 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**414 games** — automatically updated when an HTML game is added or changed.
+**418 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
+- [Sample Essay — My Ambition Entrepreneur (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-my-ambition-entrepreneur-normal.html) — updated 01 Dec 2026
+- [Sample Essay — My Ambition Entrepreneur (EASY)](https://fatinlea1001.github.io/language-games/eng-sample-essay-my-ambition-entrepreneur-easy.html) — updated 01 Dec 2026
+- [SPM Elaboration Builder — My Ambition Entrepreneur (NORMAL)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-my-ambition-entrepreneur-normal.html) — updated 01 Dec 2026
+- [SPM Elaboration Builder — My Ambition Entrepreneur (EASY)](https://fatinlea1001.github.io/language-games/eng-writing-elaboration-my-ambition-entrepreneur-easy.html) — updated 01 Dec 2026
 - [Sample Article — Teenagers Ai (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-teenagers-ai-normal.html) — updated 30 Nov 2026
 - [Sample Essay — Independence Day (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-independence-day-normal.html) — updated 30 Nov 2026
 - [Sample Article — Haze Climate Change Health (NORMAL)](https://fatinlea1001.github.io/language-games/eng-sample-essay-haze-climate-change-health-normal.html) — updated 30 Nov 2026
