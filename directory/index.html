@@ -671,6 +671,11 @@ function topicDescription(file, readmeTitle, language){
  if(stem==='eng-sample-essay-financial-literacy-teens-normal')
   return {label:'Sample Article — Financial Literacy for Teens (NORMAL)',topics:['Financial Literacy','Budgeting','Saving Habits'],theme:'SPM Writing Part 3 · Sample Article'};
  // Match every new EASY/NORMAL writing resource to one consistent title format.
+ if(/^eng-(sample-essay|writing-elaboration)-books-or-films-article-(easy|normal)$/.test(stem)){
+  const level=stem.endsWith('-easy')?'EASY':'NORMAL';
+  const sample=stem.startsWith('eng-sample-essay-');
+  return {label:(sample?'Sample Article':'SPM Elaboration Builder')+' — Books or Films: Which Is Better? ('+level+')',topics:['Books','Films','Film Adaptations'],theme:'SPM Writing Part 3 · '+(sample?'Sample Article':'Article')};
+ }
  const levelMatch=file.match(/^eng-(sample-essay|writing-elaboration)-(.+)-(easy|normal)\.html$/i);
  if(levelMatch){
   const topic=levelMatch[2].split('-').map(word=>word[0].toUpperCase()+word.slice(1)).join(' ');
@@ -707,6 +712,7 @@ function topicDescription(file, readmeTitle, language){
 function classifyEnglishGame(file){
  const name=file.toLowerCase();
  if(name.startsWith('eng-sample-essay-'))return {category:'Sample Essays',spmPart:''};
+ if(/^eng-writing-elaboration-books-or-films-article-(easy|normal)\.html$/.test(name))return {category:'SPM Practice',spmPart:'Writing Part 3'};
  if(/^eng-(missingsentence-|missing-)/.test(name))return {category:'SPM Practice',spmPart:'Reading Part 4'};
  if(/^eng-writing-elaboration-financial-literacy-teens-(easy|normal)\.html$/.test(name))return {category:'SPM Practice',spmPart:'Writing Part 3'};
  if(/^eng-writing-elaboration-eco-friendly-lifestyle-(easy|normal)\.html$/.test(name))return {category:'SPM Practice',spmPart:'Writing Part 3'};
