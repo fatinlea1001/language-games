@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**433 games** — automatically updated when an HTML game is added or changed.
+**434 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [Friends Dialogue Unfinished Homework](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-unfinished-homework-1.html) — updated 02 Dec 2026
 - [Street Interview Dialogue](https://fatinlea1001.github.io/language-games/jpn-street-interview-dialogue-1.html) — updated 02 Dec 2026
 - [Friends Dialogue Family Problem](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-family-problem-1.html) — updated 02 Dec 2026
 - [Friends Dialogue Crushes](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-crushes-1.html) — updated 02 Dec 2026
