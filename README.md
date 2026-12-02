@@ -345,15 +345,15 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Hotel Dialogue Toiletries](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-toiletries-1.html) — updated 02 Dec 2026
-- [Hotel Dialogue Breakfast](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-breakfast-1.html) — updated 02 Dec 2026
-- [Hotel Dialogue Deposit](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-deposit-1.html) — updated 02 Dec 2026
+- [Friends Dialogue Unfinished Homework](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-unfinished-homework-1.html) — updated 02 Dec 2026
+- [Friends Dialogue School Canteen Food](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-school-canteen-food-1.html) — updated 02 Dec 2026
+- [Friends Dialogue Splitting Bill Malaysia](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-splitting-bill-malaysia-1.html) — updated 02 Dec 2026
 - [Directions Tourist Information Centre](https://fatinlea1001.github.io/language-games/jpn-directions-tourist-information-centre-1.html) — updated 02 Dec 2026
 - [Directions Hotel](https://fatinlea1001.github.io/language-games/jpn-directions-hotel-1.html) — updated 02 Dec 2026
 - [Directions Bus Station](https://fatinlea1001.github.io/language-games/jpn-directions-bus-station-1.html) — updated 02 Dec 2026
-- [Friends Dialogue Splitting Bill Malaysia](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-splitting-bill-malaysia-1.html) — updated 02 Dec 2026
-- [Friends Dialogue School Canteen Food](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-school-canteen-food-1.html) — updated 02 Dec 2026
-- [Friends Dialogue Unfinished Homework](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-unfinished-homework-1.html) — updated 02 Dec 2026
+- [Hotel Dialogue Toiletries](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-toiletries-1.html) — updated 02 Dec 2026
+- [Hotel Dialogue Breakfast](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-breakfast-1.html) — updated 02 Dec 2026
+- [Hotel Dialogue Deposit](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-deposit-1.html) — updated 02 Dec 2026
 - [Street Interview Dialogue](https://fatinlea1001.github.io/language-games/jpn-street-interview-dialogue-1.html) — updated 02 Dec 2026
 - [Friends Dialogue Family Problem](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-family-problem-1.html) — updated 02 Dec 2026
 - [Friends Dialogue Crushes](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-crushes-1.html) — updated 02 Dec 2026
