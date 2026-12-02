@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**441 games** — automatically updated when an HTML game is added or changed.
+**442 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,7 +345,8 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Asking About Meals at a Hotel](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-breakfast-1.html) — updated 02 Dec 2026
+- [Hotel Dialogue Toiletries](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-toiletries-1.html) — updated 02 Dec 2026
+- [Hotel Dialogue Breakfast](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-breakfast-1.html) — updated 02 Dec 2026
 - [Hotel Dialogue Deposit](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-deposit-1.html) — updated 02 Dec 2026
 - [Directions Tourist Information Centre](https://fatinlea1001.github.io/language-games/jpn-directions-tourist-information-centre-1.html) — updated 02 Dec 2026
 - [Directions Hotel](https://fatinlea1001.github.io/language-games/jpn-directions-hotel-1.html) — updated 02 Dec 2026
