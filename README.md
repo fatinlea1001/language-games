@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [Asking for Directions to the Tourist Information Centre](https://fatinlea1001.github.io/language-games/jpn-directions-tourist-information-centre-1.html) — updated 02 Dec 2026
 - [Asking for Directions to a Hotel](https://fatinlea1001.github.io/language-games/jpn-directions-hotel-1.html) — updated 02 Dec 2026
 - [Asking for Directions to the Bus Station](https://fatinlea1001.github.io/language-games/jpn-directions-bus-station-1.html) — updated 02 Dec 2026
 - [Friends Dialogue Splitting Bill Malaysia](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-splitting-bill-malaysia-1.html) — updated 02 Dec 2026
