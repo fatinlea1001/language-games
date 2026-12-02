@@ -345,13 +345,13 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [Clothes Dialogue](https://fatinlea1001.github.io/language-games/jpn-clothes-dialogue-1.html) — updated 02 Dec 2026
 - [Train Dialogue](https://fatinlea1001.github.io/language-games/jpn-train-dialogue-1.html) — updated 02 Dec 2026
 - [Konbini Dialogue](https://fatinlea1001.github.io/language-games/jpn-konbini-dialogue-1.html) — updated 02 Dec 2026
 - [Restaurant Dialogue](https://fatinlea1001.github.io/language-games/jpn-restaurant-dialogue-1.html) — updated 02 Dec 2026
 - [Pharmacy Dialogue](https://fatinlea1001.github.io/language-games/jpn-pharmacy-dialogue-1.html) — updated 02 Dec 2026
 - [Hotel Dialogue](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-1.html) — updated 02 Dec 2026
 - [Directions Dialogue](https://fatinlea1001.github.io/language-games/jpn-directions-dialogue-1.html) — updated 02 Dec 2026
-- [Clothes Dialogue](https://fatinlea1001.github.io/language-games/jpn-clothes-dialogue-1.html) — updated 02 Dec 2026
 - [Bookstore Dialogue](https://fatinlea1001.github.io/language-games/jpn-bookstore-dialogue-1.html) — updated 02 Dec 2026
 - [Match Hiragana Kanji Meaning (Set 5)](https://fatinlea1001.github.io/language-games/jpn-match-hiragana-kanji-meaning-5.html) — updated 14 Nov 2026
 - [Match Hiragana Kanji Meaning (Set 4)](https://fatinlea1001.github.io/language-games/jpn-match-hiragana-kanji-meaning-4.html) — updated 14 Nov 2026
