@@ -345,7 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Hotel Dialogue Breakfast](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-breakfast-1.html) — updated 02 Dec 2026
+- [Asking About Meals at a Hotel](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-breakfast-1.html) — updated 02 Dec 2026
 - [Hotel Dialogue Deposit](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-deposit-1.html) — updated 02 Dec 2026
 - [Directions Tourist Information Centre](https://fatinlea1001.github.io/language-games/jpn-directions-tourist-information-centre-1.html) — updated 02 Dec 2026
 - [Directions Hotel](https://fatinlea1001.github.io/language-games/jpn-directions-hotel-1.html) — updated 02 Dec 2026
