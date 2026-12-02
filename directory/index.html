@@ -740,7 +740,7 @@ function classifyEnglishGame(file){
 /* Stable filename rules; future unmatched games remain in Show All. */
 function classifyJapaneseGame(file){
  const name=file.toLowerCase();
- if(/^jpn-(friends-dialogue-|malaysia-friends-|cafe-dialogue-|restaurant-dialogue-|konbini-dialogue-|train-dialogue-|clothes-dialogue-|hotel-dialogue-|bookstore-dialogue-|directions-dialogue-|pharmacy-dialogue-)/.test(name))return 'Dialogues & Conversations';
+ if(/^jpn-(friends-dialogue-|malaysia-friends-|cafe-dialogue-|restaurant-dialogue-|konbini-dialogue-|train-dialogue-|clothes-dialogue-|hotel-dialogue-|bookstore-dialogue-|directions-dialogue-|pharmacy-dialogue-|street-interview-dialogue-)/.test(name))return 'Dialogues & Conversations';
  if(/^jpn-match-hiragana-kanji-meaning-/.test(name))return 'JLPT N5 Basics';
  if(/^n5-(vocabulary|verb|adj)-/.test(name) || /^teform-/.test(name))return 'JLPT N5 Basics';
  if(/^n4-verb-/.test(name))return 'JLPT N4 Verbs';
