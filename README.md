@@ -345,11 +345,11 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N5 Vocabulary Weather](https://fatinlea1001.github.io/language-games/n5-vocabulary-weather-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Kitchen Utensils](https://fatinlea1001.github.io/language-games/n5-vocabulary-kitchen-utensils-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Furniture](https://fatinlea1001.github.io/language-games/n5-vocabulary-furniture-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Places In Town](https://fatinlea1001.github.io/language-games/n5-vocabulary-places-in-town-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Transportation](https://fatinlea1001.github.io/language-games/n5-vocabulary-transportation-1.html) — updated 03 Dec 2026
-- [N5 Vocabulary Weather](https://fatinlea1001.github.io/language-games/n5-vocabulary-weather-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Personal Belongings](https://fatinlea1001.github.io/language-games/n5-vocabulary-personal-belongings-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Occupations](https://fatinlea1001.github.io/language-games/n5-vocabulary-occupations-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Nature](https://fatinlea1001.github.io/language-games/n5-vocabulary-nature-1.html) — updated 03 Dec 2026
