@@ -424,6 +424,8 @@ function topicDescription(file, readmeTitle, language){
  if(stem==='teform')return describe('Japanese て-Form Builder','Verb て-Form','N5 Grammar');
  if(stem==='n5-adj')return describe('N5 Adjective Quiz','N5 Adjectives','Japanese Vocabulary');
  if(stem==='n5-verb')return describe('N5 Verb Quiz','N5 Verbs','Japanese Vocabulary');
+ const verbFlipTopics={"n4-vocabulary-daily-life-responsibilities-flip":"Daily Life & Responsibilities","n4-vocabulary-communication-learning-flip":"Communication & Learning","n4-vocabulary-travel-getting-around-flip":"Travel & Getting Around","n4-vocabulary-feelings-personal-growth-flip":"Feelings & Personal Growth","n4-vocabulary-home-cooking-nature-flip":"Home, Cooking & Nature","n4-vocabulary-shopping-services-flip":"Shopping & Services","n4-vocabulary-health-body-flip":"Health & Body","n4-vocabulary-technology-media-flip":"Technology & Media","n4-vocabulary-weather-changing-things-flip":"Weather & Changing Things","n4-vocabulary-people-plans-relationships-flip":"People, Plans & Relationships"};
+ if(verbFlipTopics[stem])return {label:'N4 Vocabulary — '+verbFlipTopics[stem]+' (Verb Flip)',topics:[verbFlipTopics[stem]],theme:'JLPT N4 Vocabulary'};
  if(stem==='n5-vocabulary-household-chores'||stem==='n4-vocabulary-household-chores')return describe('N4 Vocabulary — Household Chores (Chore Flip)','Household Chores','JLPT N4 Vocabulary');
  if(stem==='n5-vocabulary')return describe('N5 Vocabulary Quiz','Everyday Japanese Words','Japanese Vocabulary');
  if(stem==='n5-sentence')return describe('N5 Sentence Jumble','Japanese Sentence Formation','N5 Grammar');
