@@ -345,7 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Doctor Dialogue Feeling Unwell](https://fatinlea1001.github.io/language-games/jpn-doctor-dialogue-feeling-unwell-1.html) — updated 03 Dec 2026
+- [Visiting the Doctor](https://fatinlea1001.github.io/language-games/jpn-doctor-dialogue-feeling-unwell-1.html) — updated 03 Dec 2026
 - [Taxi Dialogue Chatty Driver](https://fatinlea1001.github.io/language-games/jpn-taxi-dialogue-chatty-driver-1.html) — updated 03 Dec 2026
 - [Friends Dialogue Roommate Chores](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-roommate-chores-1.html) — updated 03 Dec 2026
 - [Friends Dialogue Small Talk](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-small-talk-1.html) — updated 03 Dec 2026
