@@ -458,7 +458,7 @@ Recently updated games appear first in each category.
 - [Kanji & Katakana Spell-Off — Mixed Kanji & Katakana (Set 1)](https://fatinlea1001.github.io/language-games/jpn-spelling-kanji-katakana-1.html) — updated 10 Oct 2026
 - [て-form Builder](https://fatinlea1001.github.io/language-games/teform-1.html) — updated 06 Oct 2026
 - [N5 Vocabulary](https://fatinlea1001.github.io/language-games/n5-vocabulary-1.html) — updated 06 Oct 2026
-- [N5 Vocabulary — Household Chores (Chore Flip)](https://fatinlea1001.github.io/language-games/n5-vocabulary-household-chores-1.html) — updated 03 Dec 2026
+- [N4 Vocabulary — Household Chores (Chore Flip)](https://fatinlea1001.github.io/language-games/n5-vocabulary-household-chores-1.html) — updated 03 Dec 2026
 - [N5 Verbs (Set 1)](https://fatinlea1001.github.io/language-games/n5-verb-1.html) — updated 06 Oct 2026
 - [N5 Adjectives](https://fatinlea1001.github.io/language-games/n5-adj-1.html) — updated 06 Oct 2026
 
