@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**451 games** — automatically updated when an HTML game is added or changed.
+**452 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,7 +345,8 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Arguing About the Mess in the Kitchen](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-kitchen-mess-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Household Chores](https://fatinlea1001.github.io/language-games/n5-vocabulary-household-chores-1.html) — updated 03 Dec 2026
+- [Friends Dialogue Kitchen Mess](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-kitchen-mess-1.html) — updated 03 Dec 2026
 - [Hotel Dialogue Booking Facilities](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-booking-facilities-1.html) — updated 03 Dec 2026
 - [Office Dialogue Manager Unavailable](https://fatinlea1001.github.io/language-games/jpn-office-dialogue-manager-unavailable-1.html) — updated 03 Dec 2026
 - [Doctor Dialogue Feeling Unwell](https://fatinlea1001.github.io/language-games/jpn-doctor-dialogue-feeling-unwell-1.html) — updated 03 Dec 2026
@@ -458,7 +459,6 @@ Recently updated games appear first in each category.
 - [Kanji & Katakana Spell-Off — Mixed Kanji & Katakana (Set 1)](https://fatinlea1001.github.io/language-games/jpn-spelling-kanji-katakana-1.html) — updated 10 Oct 2026
 - [て-form Builder](https://fatinlea1001.github.io/language-games/teform-1.html) — updated 06 Oct 2026
 - [N5 Vocabulary](https://fatinlea1001.github.io/language-games/n5-vocabulary-1.html) — updated 06 Oct 2026
-- [N4 Vocabulary — Household Chores (Chore Flip)](https://fatinlea1001.github.io/language-games/n5-vocabulary-household-chores-1.html) — updated 03 Dec 2026
 - [N5 Verbs (Set 1)](https://fatinlea1001.github.io/language-games/n5-verb-1.html) — updated 06 Oct 2026
 - [N5 Adjectives](https://fatinlea1001.github.io/language-games/n5-adj-1.html) — updated 06 Oct 2026
 
