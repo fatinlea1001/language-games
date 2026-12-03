@@ -345,7 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Shoes Dialogue Sizes](https://fatinlea1001.github.io/language-games/jpn-shoes-dialogue-sizes-1.html) — updated 03 Dec 2026
+- [Asking for Sizes at a Shoe Store](https://fatinlea1001.github.io/language-games/jpn-shoes-dialogue-sizes-1.html) — updated 03 Dec 2026
 - [Clothes Dialogue Prices Funny](https://fatinlea1001.github.io/language-games/jpn-clothes-dialogue-prices-funny-1.html) — updated 03 Dec 2026
 - [Friends Dialogue Unfinished Homework](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-unfinished-homework-1.html) — updated 02 Dec 2026
 - [Friends Dialogue School Canteen Food](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-school-canteen-food-1.html) — updated 02 Dec 2026
