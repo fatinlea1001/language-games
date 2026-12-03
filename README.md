@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**462 games** — automatically updated when an HTML game is added or changed.
+**472 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,6 +345,16 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N5 Vocabulary Classroom Objects](https://fatinlea1001.github.io/language-games/n5-vocabulary-classroom-objects-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Colours](https://fatinlea1001.github.io/language-games/n5-vocabulary-colours-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Clothes](https://fatinlea1001.github.io/language-games/n5-vocabulary-clothes-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Family Members](https://fatinlea1001.github.io/language-games/n5-vocabulary-family-members-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Body Parts](https://fatinlea1001.github.io/language-games/n5-vocabulary-body-parts-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Animals](https://fatinlea1001.github.io/language-games/n5-vocabulary-animals-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Drinks](https://fatinlea1001.github.io/language-games/n5-vocabulary-drinks-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Food](https://fatinlea1001.github.io/language-games/n5-vocabulary-food-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Vegetables](https://fatinlea1001.github.io/language-games/n5-vocabulary-vegetables-1.html) — updated 03 Dec 2026
+- [N5 Vocabulary Fruits](https://fatinlea1001.github.io/language-games/n5-vocabulary-fruits-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary People Plans Relationships Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-people-plans-relationships-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Weather Changing Things Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-weather-changing-things-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Technology Media Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-technology-media-flip-1.html) — updated 03 Dec 2026
