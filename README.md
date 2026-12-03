@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [Negotiating Chores with a Roommate](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-roommate-chores-1.html) — updated 03 Dec 2026
 - [Catching Up with a Best Friend](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-small-talk-1.html) — updated 03 Dec 2026
 - [Asking for Sizes at a Shoe Store](https://fatinlea1001.github.io/language-games/jpn-shoes-dialogue-sizes-1.html) — updated 03 Dec 2026
 - [Clothes Dialogue Prices Funny](https://fatinlea1001.github.io/language-games/jpn-clothes-dialogue-prices-funny-1.html) — updated 03 Dec 2026
