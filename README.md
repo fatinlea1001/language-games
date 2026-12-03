@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**461 games** — automatically updated when an HTML game is added or changed.
+**462 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N4 Vocabulary People Plans Relationships Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-people-plans-relationships-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Weather Changing Things Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-weather-changing-things-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Technology Media Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-technology-media-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Health Body Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-health-body-flip-1.html) — updated 03 Dec 2026
