@@ -345,7 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
-- [Friends Dialogue Kitchen Mess](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-kitchen-mess-1.html) — updated 03 Dec 2026
+- [Arguing About the Mess in the Kitchen](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-kitchen-mess-1.html) — updated 03 Dec 2026
 - [Hotel Dialogue Booking Facilities](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-booking-facilities-1.html) — updated 03 Dec 2026
 - [Office Dialogue Manager Unavailable](https://fatinlea1001.github.io/language-games/jpn-office-dialogue-manager-unavailable-1.html) — updated 03 Dec 2026
 - [Doctor Dialogue Feeling Unwell](https://fatinlea1001.github.io/language-games/jpn-doctor-dialogue-feeling-unwell-1.html) — updated 03 Dec 2026
