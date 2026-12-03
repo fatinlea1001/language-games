@@ -345,6 +345,9 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N4 Vocabulary Shopping Services Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-shopping-services-flip-1.html) — updated 03 Dec 2026
+- [N4 Vocabulary Home Cooking Nature Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-home-cooking-nature-flip-1.html) — updated 03 Dec 2026
+- [N4 Vocabulary Feelings Personal Growth Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-feelings-personal-growth-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Travel Getting Around Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-travel-getting-around-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Communication Learning Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-communication-learning-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Daily Life Responsibilities Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-daily-life-responsibilities-flip-1.html) — updated 03 Dec 2026
@@ -352,9 +355,6 @@ Recently updated games appear first in each category.
 - [N4 Vocabulary Weather Changing Things Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-weather-changing-things-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Technology Media Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-technology-media-flip-1.html) — updated 03 Dec 2026
 - [N4 Vocabulary Health Body Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-health-body-flip-1.html) — updated 03 Dec 2026
-- [N4 Vocabulary Shopping Services Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-shopping-services-flip-1.html) — updated 03 Dec 2026
-- [N4 Vocabulary Home Cooking Nature Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-home-cooking-nature-flip-1.html) — updated 03 Dec 2026
-- [N4 Vocabulary Feelings Personal Growth Flip](https://fatinlea1001.github.io/language-games/n4-vocabulary-feelings-personal-growth-flip-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Household Chores](https://fatinlea1001.github.io/language-games/n5-vocabulary-household-chores-1.html) — updated 03 Dec 2026
 - [Friends Dialogue Kitchen Mess](https://fatinlea1001.github.io/language-games/jpn-friends-dialogue-kitchen-mess-1.html) — updated 03 Dec 2026
 - [Hotel Dialogue Booking Facilities](https://fatinlea1001.github.io/language-games/jpn-hotel-dialogue-booking-facilities-1.html) — updated 03 Dec 2026
