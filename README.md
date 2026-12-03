@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N5 Vocabulary Nature](https://fatinlea1001.github.io/language-games/n5-vocabulary-nature-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Hobbies Sports](https://fatinlea1001.github.io/language-games/n5-vocabulary-hobbies-sports-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Daily Routines](https://fatinlea1001.github.io/language-games/n5-vocabulary-daily-routines-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Weather](https://fatinlea1001.github.io/language-games/n5-vocabulary-weather-1.html) — updated 03 Dec 2026
@@ -354,7 +355,6 @@ Recently updated games appear first in each category.
 - [N5 Vocabulary Transportation](https://fatinlea1001.github.io/language-games/n5-vocabulary-transportation-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Personal Belongings](https://fatinlea1001.github.io/language-games/n5-vocabulary-personal-belongings-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Occupations](https://fatinlea1001.github.io/language-games/n5-vocabulary-occupations-1.html) — updated 03 Dec 2026
-- [N5 Vocabulary Nature](https://fatinlea1001.github.io/language-games/n5-vocabulary-nature-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Classroom Objects](https://fatinlea1001.github.io/language-games/n5-vocabulary-classroom-objects-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Colours](https://fatinlea1001.github.io/language-games/n5-vocabulary-colours-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Clothes](https://fatinlea1001.github.io/language-games/n5-vocabulary-clothes-1.html) — updated 03 Dec 2026
