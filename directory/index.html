@@ -177,7 +177,6 @@ html.embedded-view .game-sub{gap:4px}
       <div class="category-tabs japanese-category-tabs" role="group" aria-label="Choose a Japanese game category">
         <button type="button" class="category-tab japanese-category-tab" data-japanese-category="Dialogues &amp; Conversations" aria-pressed="false"><span class="category-icon" aria-hidden="true">💬</span><span class="category-label">Dialogues &amp; Conversations</span><span class="category-count">0 games</span></button>
         <button type="button" class="category-tab japanese-category-tab" data-japanese-category="JLPT N5 Basics" aria-pressed="false"><span class="category-icon" aria-hidden="true">🌱</span><span class="category-label">JLPT N5 Basics</span><span class="category-count">0 games</span></button>
-        <button type="button" class="category-tab japanese-category-tab" data-japanese-category="JLPT N4 Verbs" aria-pressed="false"><span class="category-icon" aria-hidden="true">🌷</span><span class="category-label">JLPT N4 Verbs</span><span class="category-count">0 games</span></button>
         <button type="button" class="category-tab japanese-category-tab" data-japanese-category="JLPT N4 Vocabulary" aria-pressed="false"><span class="category-icon" aria-hidden="true">🧺</span><span class="category-label">JLPT N4 Vocabulary</span><span class="category-count">0 games</span></button>
         <button type="button" class="category-tab japanese-category-tab" data-japanese-category="Sentence Building" aria-pressed="false"><span class="category-icon" aria-hidden="true">🧩</span><span class="category-label">Sentence Building</span><span class="category-count">0 games</span></button>
         <button type="button" class="category-tab japanese-category-tab" data-japanese-category="Reading &amp; Stories" aria-pressed="false"><span class="category-icon" aria-hidden="true">📖</span><span class="category-label">Reading &amp; Stories</span><span class="category-count">0 games</span></button>
@@ -746,7 +745,7 @@ function classifyJapaneseGame(file){
  if(/^jpn-match-hiragana-kanji-meaning-/.test(name))return 'JLPT N5 Basics';
  if(name==='n5-vocabulary-household-chores-1.html' || /^n4-vocabulary-/.test(name))return 'JLPT N4 Vocabulary';
  if(/^n5-(vocabulary|verb|adj)-/.test(name) || /^teform-/.test(name))return 'JLPT N5 Basics';
- if(/^n4-verb-/.test(name))return 'JLPT N4 Verbs';
+ if(/^n4-verb-/.test(name))return 'JLPT N4 Vocabulary';
  if(/^n[45]-sentence-/.test(name))return 'Sentence Building';
  if(/^jpn-(reading-|story-emoji-fill-)/.test(name))return 'Reading & Stories';
  if(/^jpn-spelling-kanji-katakana-/.test(name))return 'Kanji & Spelling';
