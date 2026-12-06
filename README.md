@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**500 games** — automatically updated when an HTML game is added or changed.
+**501 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N5 Grammar 19 Time Sequence Frequency](https://fatinlea1001.github.io/language-games/n5-grammar-19-time-sequence-frequency.html) — updated 06 Dec 2026
 - [N5 Grammar 18 Explanations Curiosity](https://fatinlea1001.github.io/language-games/n5-grammar-18-explanations-curiosity.html) — updated 06 Dec 2026
 - [N5 Grammar 17 Sentence Ending Particles](https://fatinlea1001.github.io/language-games/n5-grammar-17-sentence-ending-particles.html) — updated 06 Dec 2026
 - [N5 Grammar 16 Negative Or Seeking Agreement](https://fatinlea1001.github.io/language-games/n5-grammar-16-negative-or-seeking-agreement.html) — updated 06 Dec 2026
