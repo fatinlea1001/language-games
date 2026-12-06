@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**482 games** — automatically updated when an HTML game is added or changed.
+**483 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N5 Grammar 01 Being And Identity](https://fatinlea1001.github.io/language-games/n5-grammar-01-being-and-identity.html) — updated 06 Dec 2026
 - [N5 Vocabulary Personal Belongings](https://fatinlea1001.github.io/language-games/n5-vocabulary-personal-belongings-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Occupations](https://fatinlea1001.github.io/language-games/n5-vocabulary-occupations-1.html) — updated 03 Dec 2026
 - [N5 Vocabulary Nature](https://fatinlea1001.github.io/language-games/n5-vocabulary-nature-1.html) — updated 03 Dec 2026
