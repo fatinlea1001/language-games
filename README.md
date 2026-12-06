@@ -3,7 +3,7 @@ English and Japanese Games and Quiz
 
 <!-- AUTO-GAMES:START -->
 ## 🎮 Play My Language Games
-**494 games** — automatically updated when an HTML game is added or changed.
+**495 games** — automatically updated when an HTML game is added or changed.
 Recently updated games appear first in each category.
 
 ### 🇬🇧 English Games
@@ -345,6 +345,7 @@ Recently updated games appear first in each category.
 - [Verb to Noun (Set 1)](https://fatinlea1001.github.io/language-games/eng-verbtonoun-1.html) — updated 08 Oct 2026
 
 ### 🇯🇵 Japanese Games
+- [N5 Grammar 13 Permission Prohibition](https://fatinlea1001.github.io/language-games/n5-grammar-13-permission-prohibition.html) — updated 06 Dec 2026
 - [N5 Grammar 12 Requests Invitations](https://fatinlea1001.github.io/language-games/n5-grammar-12-requests-invitations.html) — updated 06 Dec 2026
 - [N5 Grammar 11 Wants And Desires](https://fatinlea1001.github.io/language-games/n5-grammar-11-wants-and-desires.html) — updated 06 Dec 2026
 - [N5 Grammar 10 Actions Ongoing States](https://fatinlea1001.github.io/language-games/n5-grammar-10-actions-ongoing-states.html) — updated 06 Dec 2026
