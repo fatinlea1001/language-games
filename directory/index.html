@@ -273,6 +273,7 @@ function gameStyle(path, language){
  if(name.includes('truefalse'))return {emoji:'✅',bg:'#fbe9f6',topic:'True or false'};
  if(name.includes('verbtonoun'))return {emoji:'📝',bg:'#f9ebdc',topic:'Word formation'};
  if(name.includes('preposition'))return {emoji:'📍',bg:'#ebedff',topic:'Prepositions'};
+ if(/^n[45]-grammar-/.test(name))return {emoji:'📝',bg:'#e5f3ea',topic:'Japanese grammar'};
  if(name.includes('teform'))return {emoji:'✍️',bg:'#fff1dc',topic:'Japanese grammar'};
  if(/^n4-verb-/.test(name))return {emoji:'🌷',bg:'#ffebf5',topic:'JLPT N4 verbs'};
  return language==='Japanese'?{emoji:'🌸',bg:'#ffeaf3',topic:'Japanese practice'}:{emoji:'🎮',bg:'#eeeaff',topic:'English practice'};
@@ -375,6 +376,7 @@ const JUMBLE_BASE={
  'environment':'Environment'
 };
 function topicDescription(file, readmeTitle, language){
+ if(/^n[45]-grammar-/.test(file))return {label:readmeTitle,topics:['Grammar (文法)'],theme:file.startsWith('n5-')?'JLPT N5 Grammar':'JLPT N4 Grammar'};
  const setMatch=file.match(/^(.*?)-(\d+)\.html$/i);
  const stem=setMatch?setMatch[1]:file.replace(/\.html$/i,'');
  const number=setMatch?Number(setMatch[2]):0;
@@ -743,6 +745,8 @@ function classifyEnglishGame(file){
 /* Stable filename rules; future unmatched games remain in Show All. */
 function classifyJapaneseGame(file){
  const name=file.toLowerCase();
+ if(/^n5-grammar-/.test(name))return 'JLPT N5 Basics';
+ if(/^n4-grammar-/.test(name))return 'JLPT N4 Vocabulary';
  if(/^jpn-(friends-dialogue-|malaysia-friends-|cafe-dialogue-|restaurant-dialogue-|konbini-dialogue-|train-dialogue-|clothes-dialogue-|hotel-dialogue-|bookstore-dialogue-|directions-dialogue-|pharmacy-dialogue-|street-interview-dialogue-)/.test(name))return 'Dialogues & Conversations';
  if(/^jpn-match-hiragana-kanji-meaning-/.test(name))return 'JLPT N5 Basics';
  if(name==='n5-vocabulary-household-chores-1.html' || /^n4-vocabulary-/.test(name))return 'JLPT N4 Vocabulary';
